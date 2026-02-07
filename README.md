@@ -1,3 +1,5 @@
 # Documentation
 
 <!-- commit-log: 2026-02-02T17:36:46 - fix: resolve state update causing unnecessary re-renders -->
+
+<!-- commit-log: 2026-02-07T13:48:14 - fix: handle empty state in list components -->
