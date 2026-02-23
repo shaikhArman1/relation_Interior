@@ -5,3 +5,5 @@
 <!-- commit-log: 2026-02-07T13:48:14 - fix: handle empty state in list components -->
 
 <!-- commit-log: 2026-02-11T09:55:17 - style: add micro-animations for better UX -->
+
+<!-- commit-log: 2026-02-23T16:03:31 - feat: improve responsive layout for mobile screens -->
