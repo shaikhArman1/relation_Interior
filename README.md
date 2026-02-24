@@ -7,3 +7,5 @@
 <!-- commit-log: 2026-02-11T09:55:17 - style: add micro-animations for better UX -->
 
 <!-- commit-log: 2026-02-23T16:03:31 - feat: improve responsive layout for mobile screens -->
+
+<!-- commit-log: 2026-02-24T20:01:11 - feat: add dark mode toggle support -->
