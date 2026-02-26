@@ -9,3 +9,5 @@
 <!-- commit-log: 2026-02-23T16:03:31 - feat: improve responsive layout for mobile screens -->
 
 <!-- commit-log: 2026-02-24T20:01:11 - feat: add dark mode toggle support -->
+
+<!-- commit-log: 2026-02-26T21:28:50 - fix: handle empty state in list components -->
