@@ -11,3 +11,5 @@
 <!-- commit-log: 2026-02-24T20:01:11 - feat: add dark mode toggle support -->
 
 <!-- commit-log: 2026-02-26T21:28:50 - fix: handle empty state in list components -->
+
+<!-- commit-log: 2026-03-02T15:14:25 - style: improve button hover transitions -->
