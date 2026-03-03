@@ -13,3 +13,5 @@
 <!-- commit-log: 2026-02-26T21:28:50 - fix: handle empty state in list components -->
 
 <!-- commit-log: 2026-03-02T15:14:25 - style: improve button hover transitions -->
+
+<!-- commit-log: 2026-03-03T12:44:39 - fix: correct z-index layering on modal overlay -->
