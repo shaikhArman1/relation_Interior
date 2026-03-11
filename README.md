@@ -17,3 +17,5 @@
 <!-- commit-log: 2026-03-03T12:44:39 - fix: correct z-index layering on modal overlay -->
 
 <!-- commit-log: 2026-03-08T15:52:09 - refactor: convert class component to functional with hooks -->
+
+<!-- commit-log: 2026-03-11T16:43:29 - style: update color palette and spacing tokens -->
