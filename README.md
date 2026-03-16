@@ -19,3 +19,5 @@
 <!-- commit-log: 2026-03-08T15:52:09 - refactor: convert class component to functional with hooks -->
 
 <!-- commit-log: 2026-03-11T16:43:29 - style: update color palette and spacing tokens -->
+
+<!-- commit-log: 2026-03-16T15:09:33 - chore: update package.json dependencies -->
