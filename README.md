@@ -23,3 +23,5 @@
 <!-- commit-log: 2026-03-16T15:09:33 - chore: update package.json dependencies -->
 
 <!-- commit-log: 2026-03-17T17:03:28 - feat: improve responsive layout for mobile screens -->
+
+<!-- commit-log: 2026-03-22T15:30:23 - style: update color palette and spacing tokens -->
