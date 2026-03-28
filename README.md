@@ -25,3 +25,5 @@
 <!-- commit-log: 2026-03-17T17:03:28 - feat: improve responsive layout for mobile screens -->
 
 <!-- commit-log: 2026-03-22T15:30:23 - style: update color palette and spacing tokens -->
+
+<!-- commit-log: 2026-03-28T12:36:48 - fix: correct date formatting in display components -->
