@@ -33,3 +33,5 @@
 <!-- commit-log: 2026-05-15T14:32:58 - feat: improve responsive layout for mobile screens -->
 
 <!-- commit-log: 2026-05-15T16:16:20 - style: add micro-animations for better UX -->
+
+<!-- commit-log: 2026-05-15T17:17:17 - style: update color palette and spacing tokens -->
