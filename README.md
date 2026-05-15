@@ -35,3 +35,5 @@
 <!-- commit-log: 2026-05-15T16:16:20 - style: add micro-animations for better UX -->
 
 <!-- commit-log: 2026-05-15T17:17:17 - style: update color palette and spacing tokens -->
+
+<!-- commit-log: 2026-05-15T20:43:48 - refactor: extract reusable Card component -->
