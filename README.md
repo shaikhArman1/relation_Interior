@@ -37,3 +37,5 @@
 <!-- commit-log: 2026-05-15T17:17:17 - style: update color palette and spacing tokens -->
 
 <!-- commit-log: 2026-05-15T20:43:48 - refactor: extract reusable Card component -->
+
+<!-- commit-log: 2026-05-15T21:52:16 - chore: update package.json dependencies -->
