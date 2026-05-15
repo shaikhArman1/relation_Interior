@@ -27,3 +27,5 @@
 <!-- commit-log: 2026-03-22T15:30:23 - style: update color palette and spacing tokens -->
 
 <!-- commit-log: 2026-03-28T12:36:48 - fix: correct date formatting in display components -->
+
+<!-- commit-log: 2026-05-15T09:52:30 - refactor: convert class component to functional with hooks -->
