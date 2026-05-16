@@ -39,3 +39,5 @@
 <!-- commit-log: 2026-05-15T20:43:48 - refactor: extract reusable Card component -->
 
 <!-- commit-log: 2026-05-15T21:52:16 - chore: update package.json dependencies -->
+
+<!-- commit-log: 2026-05-16T15:27:20 - refactor: split large component into sub-components -->
