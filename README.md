@@ -49,3 +49,5 @@
 <!-- commit-log: 2026-05-30T13:31:55 - fix: resolve stale closure in useEffect hook -->
 
 <!-- commit-log: 2026-05-30T16:42:10 - fix: resolve stale closure in useEffect hook -->
+
+<!-- commit-log: 2026-05-30T21:34:29 - feat: improve responsive layout for mobile screens -->
