@@ -45,3 +45,5 @@
 <!-- commit-log: 2026-05-30T10:09:19 - feat: add dark mode toggle support -->
 
 <!-- commit-log: 2026-05-30T12:10:42 - refactor: convert class component to functional with hooks -->
+
+<!-- commit-log: 2026-05-30T13:31:55 - fix: resolve stale closure in useEffect hook -->
