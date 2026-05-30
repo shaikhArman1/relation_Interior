@@ -47,3 +47,5 @@
 <!-- commit-log: 2026-05-30T12:10:42 - refactor: convert class component to functional with hooks -->
 
 <!-- commit-log: 2026-05-30T13:31:55 - fix: resolve stale closure in useEffect hook -->
+
+<!-- commit-log: 2026-05-30T16:42:10 - fix: resolve stale closure in useEffect hook -->
