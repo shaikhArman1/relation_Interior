@@ -53,3 +53,5 @@
 <!-- commit-log: 2026-05-30T21:34:29 - feat: improve responsive layout for mobile screens -->
 
 <!-- commit-log: 2026-05-30T22:34:33 - refactor: convert class component to functional with hooks -->
+
+<!-- commit-log: 2026-05-31T14:42:40 - feat: add keyboard navigation support -->
