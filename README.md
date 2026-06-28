@@ -61,3 +61,5 @@
 <!-- commit-log: 2026-06-28T10:46:52 - refactor: split large component into sub-components -->
 
 <!-- commit-log: 2026-06-28T11:35:18 - fix: resolve stale closure in useEffect hook -->
+
+<!-- commit-log: 2026-06-28T12:50:54 - refactor: extract reusable Card component -->
