@@ -57,3 +57,5 @@
 <!-- commit-log: 2026-05-31T14:42:40 - feat: add keyboard navigation support -->
 
 <!-- commit-log: 2026-06-02T10:14:43 - feat: improve responsive layout for mobile screens -->
+
+<!-- commit-log: 2026-06-28T10:46:52 - refactor: split large component into sub-components -->
