@@ -67,3 +67,5 @@
 <!-- commit-log: 2026-06-28T15:44:36 - refactor: convert class component to functional with hooks -->
 
 <!-- commit-log: 2026-06-28T15:43:52 - fix: correct z-index layering on modal overlay -->
+
+<!-- commit-log: 2026-06-28T20:37:31 - chore: update package.json dependencies -->
