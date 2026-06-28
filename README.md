@@ -59,3 +59,5 @@
 <!-- commit-log: 2026-06-02T10:14:43 - feat: improve responsive layout for mobile screens -->
 
 <!-- commit-log: 2026-06-28T10:46:52 - refactor: split large component into sub-components -->
+
+<!-- commit-log: 2026-06-28T11:35:18 - fix: resolve stale closure in useEffect hook -->
