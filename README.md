@@ -65,3 +65,5 @@
 <!-- commit-log: 2026-06-28T12:50:54 - refactor: extract reusable Card component -->
 
 <!-- commit-log: 2026-06-28T15:44:36 - refactor: convert class component to functional with hooks -->
+
+<!-- commit-log: 2026-06-28T15:43:52 - fix: correct z-index layering on modal overlay -->
