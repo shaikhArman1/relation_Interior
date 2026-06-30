@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 115" fill="none" aria-label="Relation Interior">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer roof -->
+    <polyline points="5,63 50,16 95,63" stroke-width="3.2"/>
+    <!-- Inner roof (double line) -->
+    <polyline points="16,55 50,26 84,55" stroke-width="1.8"/>
+    <!-- Walls -->
+    <rect x="16" y="63" width="68" height="48" stroke-width="3.2"/>
+    <!-- Floor base line -->
+    <line x1="5" y1="111" x2="95" y2="111" stroke-width="4"/>
+
+    <!-- Floor lamp (left) -->
+    <line x1="32" y1="106" x2="32" y2="80" stroke-width="2.2"/>
+    <path d="M21,80 Q32,71 43,80" stroke-width="2.2" fill="none"/>
+    <ellipse cx="32" cy="107.5" rx="7" ry="2.5" stroke-width="2.2"/>
+
+    <!-- Armchair (center) -->
+    <rect x="48" y="82" width="25" height="15" rx="2.5" stroke-width="2.2"/>
+    <rect x="48" y="95" width="25" height="13" rx="2" stroke-width="2.2"/>
+    <rect x="44" y="85" width="5" height="20" rx="2" stroke-width="2.2"/>
+    <rect x="72" y="85" width="5" height="20" rx="2" stroke-width="2.2"/>
+
+    <!-- Plant (right) -->
+    <path d="M75,111 L77,99 L85,99 L87,111 Z" stroke-width="2.2"/>
+    <path d="M81,99 Q81,91 76,84" stroke-width="1.8" fill="none"/>
+    <path d="M81,99 Q83,89 89,83" stroke-width="1.8" fill="none"/>
+    <ellipse cx="74" cy="82" rx="5" ry="3.5" transform="rotate(-20,74,82)" stroke-width="1.8"/>
+    <ellipse cx="90" cy="81" rx="5" ry="3.5" transform="rotate(25,90,81)" stroke-width="1.8"/>
+    <circle cx="81" cy="82" r="3.5" stroke-width="1.8"/>
+  </g>
+</svg>
