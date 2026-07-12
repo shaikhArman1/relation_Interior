@@ -69,3 +69,5 @@
 <!-- commit-log: 2026-06-28T15:43:52 - fix: correct z-index layering on modal overlay -->
 
 <!-- commit-log: 2026-06-28T20:37:31 - chore: update package.json dependencies -->
+
+<!-- commit-log: 2026-07-12T14:51:36 - refactor: extract reusable Card component -->
