@@ -77,3 +77,5 @@
 <!-- commit-log: 2026-07-13T13:48:07 - style: update color palette and spacing tokens -->
 
 <!-- commit-log: 2026-07-13T16:26:00 - feat: add dark mode toggle support -->
+
+<!-- commit-log: 2026-07-13T18:45:24 - fix: correct z-index layering on modal overlay -->
