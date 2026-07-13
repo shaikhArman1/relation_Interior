@@ -79,3 +79,5 @@
 <!-- commit-log: 2026-07-13T16:26:00 - feat: add dark mode toggle support -->
 
 <!-- commit-log: 2026-07-13T18:45:24 - fix: correct z-index layering on modal overlay -->
+
+<!-- commit-log: 2026-07-13T19:49:28 - fix: handle empty state in list components -->
