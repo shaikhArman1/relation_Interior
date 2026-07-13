@@ -81,3 +81,5 @@
 <!-- commit-log: 2026-07-13T18:45:24 - fix: correct z-index layering on modal overlay -->
 
 <!-- commit-log: 2026-07-13T19:49:28 - fix: handle empty state in list components -->
+
+<!-- commit-log: 2026-07-13T20:35:40 - fix: handle empty state in list components -->
