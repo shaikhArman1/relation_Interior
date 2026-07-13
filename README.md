@@ -75,3 +75,5 @@
 <!-- commit-log: 2026-07-13T11:58:52 - feat: add loading skeleton for async data -->
 
 <!-- commit-log: 2026-07-13T13:48:07 - style: update color palette and spacing tokens -->
+
+<!-- commit-log: 2026-07-13T16:26:00 - feat: add dark mode toggle support -->
