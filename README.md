@@ -83,3 +83,5 @@
 <!-- commit-log: 2026-07-13T19:49:28 - fix: handle empty state in list components -->
 
 <!-- commit-log: 2026-07-13T20:35:40 - fix: handle empty state in list components -->
+
+<!-- commit-log: 2026-07-25T15:46:57 - fix: correct date formatting in display components -->
