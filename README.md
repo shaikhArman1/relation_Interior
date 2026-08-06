@@ -91,3 +91,5 @@
 <!-- commit-log: 2026-08-06T13:40:09 - feat: add keyboard navigation support -->
 
 <!-- commit-log: 2026-08-06T14:34:19 - docs: update component props documentation -->
+
+<!-- commit-log: 2026-08-06T21:15:37 - refactor: split large component into sub-components -->
