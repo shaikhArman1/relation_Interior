@@ -89,3 +89,5 @@
 <!-- commit-log: 2026-08-06T09:57:49 - style: update color palette and spacing tokens -->
 
 <!-- commit-log: 2026-08-06T13:40:09 - feat: add keyboard navigation support -->
+
+<!-- commit-log: 2026-08-06T14:34:19 - docs: update component props documentation -->
