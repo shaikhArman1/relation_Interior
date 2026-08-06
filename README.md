@@ -85,3 +85,5 @@
 <!-- commit-log: 2026-07-13T20:35:40 - fix: handle empty state in list components -->
 
 <!-- commit-log: 2026-07-25T15:46:57 - fix: correct date formatting in display components -->
+
+<!-- commit-log: 2026-08-06T09:57:49 - style: update color palette and spacing tokens -->
