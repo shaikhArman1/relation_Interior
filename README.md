@@ -93,3 +93,5 @@
 <!-- commit-log: 2026-08-06T14:34:19 - docs: update component props documentation -->
 
 <!-- commit-log: 2026-08-06T21:15:37 - refactor: split large component into sub-components -->
+
+<!-- commit-log: 2026-08-06T21:25:58 - feat: improve responsive layout for mobile screens -->
