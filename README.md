@@ -87,3 +87,5 @@
 <!-- commit-log: 2026-07-25T15:46:57 - fix: correct date formatting in display components -->
 
 <!-- commit-log: 2026-08-06T09:57:49 - style: update color palette and spacing tokens -->
+
+<!-- commit-log: 2026-08-06T13:40:09 - feat: add keyboard navigation support -->
