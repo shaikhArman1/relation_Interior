@@ -95,3 +95,5 @@
 <!-- commit-log: 2026-08-06T21:15:37 - refactor: split large component into sub-components -->
 
 <!-- commit-log: 2026-08-06T21:25:58 - feat: improve responsive layout for mobile screens -->
+
+<!-- commit-log: 2026-08-17T22:26:11 - fix: correct date formatting in display components -->
